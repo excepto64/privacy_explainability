@@ -36,7 +36,7 @@ Moreover the column information file columns_prostate.csv includes relevant info
 The output is logged using mlflow, so to activate the mlflow application you need to run `mlflow server`, specifiyng the port if necessary with `mlflow server --port <port_number>`.
 
 ## Authors and acknowledgment
-Adam Harrison - the code
+Adam Harrison - the code. Work peerformed while working for IT Innovation, University of Southampton.
 
 Chris Duckworth - supervision
 
